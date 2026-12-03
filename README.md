@@ -4,7 +4,7 @@
 
 <h1 align="center">Bookglow</h1>
 
-<p align="center">Books, audiobooks, free classics, feeds and podcasts in one library for Android. Read them in your own size and spacing, or let a voice read them to you. No account, no ads, no tracking.</p>
+<p align="center">Books, audiobooks, feeds and podcasts in one library for Android. Read them in your own size and spacing, or let a voice read them to you. No account, no ads, no tracking.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow"><b>Google Play</b></a> ·
@@ -24,7 +24,7 @@ This repo is the public home for Bookglow users: the user guide, bug reports and
 5. Open Library, Feeds and tap Add a feed to follow a site. Open Library, Podcasts and tap Find a show to follow a podcast.
 6. Settings, Widgets and tiles adds the home screen widgets and the Read aloud tile.
 
-Free: reading and playing everything, every file format, audiobooks, free classics, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting. Insider, 1.99 a month (0.99 in countries with lower prices), managed in Google Play: natural voices, feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
+Free: reading and playing everything, every file format, audiobooks, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting. Insider, 1.99 a month (0.99 in countries with lower prices), managed in Google Play: natural voices, feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
 
 ## The guide
 
