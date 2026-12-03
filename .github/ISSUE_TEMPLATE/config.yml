@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: User guide
+    url: https://zanoshky.github.io/bookglow-app/
+    about: Every screen explained, short recipes, fixes and answers to common questions.
+  - name: bookglow.zanoski.com
+    url: https://bookglow.zanoski.com
+    about: The Bookglow website, with the privacy policy and the terms.
