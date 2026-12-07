@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow"><b>Google Play</b></a> ·
-  <a href="https://bookglow.zanoski.com"><b>bookglow.zanoski.com</b></a> ·
+  <a href="https://zanoshky.github.io/bookglow-app/privacy.html"><b>Privacy</b></a> ·
   <a href="https://zanoshky.github.io/bookglow-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/bookglow-app/issues/new/choose"><b>Report a bug</b></a>
 </p>
