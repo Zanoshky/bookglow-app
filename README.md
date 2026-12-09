@@ -19,12 +19,12 @@ This repo is the public home for Bookglow users. It has the user guide, bug repo
 
 1. Install Bookglow from Google Play. It runs on Android 10 or newer.
 2. On the first run, pick what you read. Each choice fills its own page in your Library.
-3. Open Library, Books. Tap Add files. Pick EPUB, PDF, text, FB2, CBZ or audiobook files.
+3. Open Library, then Books. Tap Add files. Pick EPUB, PDF, text, FB2, CBZ or audiobook files.
 4. Open a book. Tap Start reading, or tap Listen to hear it read aloud.
-5. To follow a site, open Library, Feeds and tap Add a feed. To follow a podcast, open Library, Podcasts and tap Find a show.
-6. To add the home screen widgets and the Read aloud tile, open Settings, Widgets and tiles.
+5. To follow a site, open Library, then Feeds. Tap Add a feed. To follow a podcast, open Library, then Podcasts. Tap Find a show.
+6. To add the home screen widgets and the Read aloud tile, open Settings, then Widgets and tiles.
 
-Free: you can read and play everything. Every file format opens. Audiobooks, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting are free.
+Free: you can read and play everything. Every file format opens. These features are free: audiobooks, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting.
 
 Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play manages it. Insider adds natural voices, feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
 
@@ -32,19 +32,19 @@ Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play ma
 
 | Page | What is in it |
 | --- | --- |
-| [Home](https://zanoshky.github.io/bookglow-app/) | Quick start, free and Insider, credits |
-| [Guide](https://zanoshky.github.io/bookglow-app/guide.html) | Every screen, in the order you meet them |
-| [Cookbook](https://zanoshky.github.io/bookglow-app/cookbook.html) | Short recipes, a few taps each |
-| [Runbook](https://zanoshky.github.io/bookglow-app/runbook.html) | The symptom, the reason and the taps that fix it, for Insider, voices, DRM files, feeds and downloads |
-| [Questions](https://zanoshky.github.io/bookglow-app/faq.html) | Answers to common questions |
-| [Report a bug](https://zanoshky.github.io/bookglow-app/report.html) | What a good report has |
+| [Home](https://zanoshky.github.io/bookglow-app/) | This page has the quick start, free and Insider, and credits. |
+| [Guide](https://zanoshky.github.io/bookglow-app/guide.html) | This page has every screen, in the order you meet them. |
+| [Cookbook](https://zanoshky.github.io/bookglow-app/cookbook.html) | This page has short recipes, a few taps each. |
+| [Runbook](https://zanoshky.github.io/bookglow-app/runbook.html) | This page has the symptom, the reason, and the taps that fix it. It covers Insider, voices, DRM files, feeds and downloads. |
+| [Questions](https://zanoshky.github.io/bookglow-app/faq.html) | This page has answers to common questions. |
+| [Report a bug](https://zanoshky.github.io/bookglow-app/report.html) | This page shows what a good report contains. |
 
-The source of the guide is plain HTML in [docs](docs).
+The guide source is plain HTML. Find it in [docs](docs).
 
 ## Report a bug or ask for a feature
 
 1. Search the [open issues](https://github.com/Zanoshky/bookglow-app/issues) first.
-2. Otherwise open a [bug report](https://github.com/Zanoshky/bookglow-app/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/bookglow-app/issues/new?template=feature_request.yml).
+2. Otherwise, open a [bug report](https://github.com/Zanoshky/bookglow-app/issues/new?template=bug_report.yml) or a [feature request](https://github.com/Zanoshky/bookglow-app/issues/new?template=feature_request.yml).
 3. Issues are public. Do not write anything private.
 
 If you have no GitHub account, write to support@zanoski.com.
