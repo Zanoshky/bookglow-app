@@ -27,7 +27,7 @@
 
     <p class="kicker">Runbook</p>
     <h1>Runbook</h1>
-    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 1.14.</p>
+    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 1.15.</p>
     <h2 id="insidergone">I paid for Insider. The paid features are still locked.</h2>
     <dl><dt>Why</dt><dd>Bookglow asks Google Play when it starts. A slow or pending payment can take a few minutes to appear. The Insider page shows <em>Your payment is pending</em> until Play confirms the payment.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -42,14 +42,14 @@
     <ol><li>Open Settings, Bookglow Insider.</li><li>Tap Manage subscription. Google Play opens.</li><li>Cancel there.</li></ol>
     <p>Insider stays active until the end of the paid month. Bookglow keeps your saved settings. The settings come back when you subscribe again.</p>
     <h2 id="refund">I got a refund. Insider went away.</h2>
-    <dl><dt>Why</dt><dd>Bookglow asks Google Play when it starts. A refund or an ended subscription takes Insider away. This is normal.</dd></dl>
+    <dl><dt>Why</dt><dd>Bookglow asks Google Play when it starts. A refund or an ended subscription takes Insider away. This is normal. Bookglow does not end Insider on one empty answer from Play. It ends Insider when Play shows no plan on three different days.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Nothing needs fixing. Your books, feeds, podcasts and positions stay. Locked rows go back to locked.</li></ol>
     <h2 id="newphone">Insider is gone on my new phone</h2>
     <dl><dt>Why</dt><dd>Insider belongs to your Google account, not to the phone.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Sign in to Google Play with the same account.</li><li>Open Bookglow. Wait a minute. Open Settings, Bookglow Insider.</li></ol>
-    <p>Your books and positions do not move by themselves. On the new phone, pick the book files again with Add files.</p>
+    <p>The Google backup brings back your settings and your reading streak. It does not bring back books, picked files, feeds, podcasts and positions. On the new phone, pick the book files again with Add files. Feeds and followed shows move only with a phone to phone transfer.</p>
     <h2 id="voicedl">A voice will not download</h2>
     <dl><dt>Why</dt><dd>Voice files are large. They come from github.com. The row can say <em>Download failed. Try again</em>, <em>Waiting for Wi-Fi</em>, <em>Waiting for your OK</em> or <em>No connection</em>. Your Downloads choice sets the networks that a download can use. If you start a download by hand, and the network is not allowed, Bookglow asks first.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -100,7 +100,7 @@
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Check that you are online.</li><li>Try fewer words. Or try the exact name of the show.</li><li>Open the website of the show. Copy its feed link. Tap Paste a feed link in Find a show.</li></ol>
     <h2 id="podplay">An episode will not play or download</h2>
-    <dl><dt>Why</dt><dd>The server of the show can be slow. The file can also be gone. The message says <em>The episode could not be played</em>, or <em>The download did not finish. Try again.</em></dd></dl>
+    <dl><dt>Why</dt><dd>The server of the show can be slow. The file can also be gone. The message says <em>The episode could not be played</em>, or <em>The download did not finish. Try again.</em> In version 1.14 and older, a download could stop when you left the app. The message said that the connection dropped. Version 1.15 fixes this: downloads go on when you leave the app. Update the app.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Try again in a minute.</li><li>Check that Settings, Downloads allows the network that you use.</li><li>Make sure that the phone has free space.</li><li>If one show always fails, unfollow it. Then follow it again.</li></ol>
     <h2 id="adsnone">Ads are not skipped, or I see no ads marked</h2>
@@ -108,14 +108,15 @@
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open Settings, Podcasts. Check that Skip ads is not set to Play it.</li><li>Check that Insider is active in Settings, Bookglow Insider.</li><li>Turn on the sources that you want under Ads and sponsor reads.</li><li>If a wrong spot was skipped, tap Undo. Or tap Not an ad on it.</li></ol>
     <h2 id="lockscreen">No player on the lock screen or headphones</h2>
-    <dl><dt>Why</dt><dd>Android decides if Bookglow can show notifications. The player is inside a notification.</dd></dl>
+    <dl><dt>Why</dt><dd>Android decides if Bookglow can show notifications. The player is inside a notification. A paused podcast keeps its player for about 15 minutes. After that, Bookglow closes it.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open Settings, Notifications and lock screen.</li><li>Tap Allow notifications.</li><li>If it says blocked, tap Open phone settings. Turn notifications on for Bookglow.</li></ol>
     <h2 id="downloads">Which network does Bookglow download on?</h2>
     <dl><dt>Why</dt><dd>The Downloads choice applies to every download that Bookglow starts by itself. Examples are new episodes and feed refresh.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open Settings, Downloads.</li><li>Tap Download on. A drawer opens. Pick Off (by hand only), Wi-Fi only, Wi-Fi and mobile data (not while roaming), or Any network.</li></ol>
-    <p>A download that you start by hand, such as a voice, asks first when the network is not allowed. One tap lets the download use mobile data one time.</p>
+    <p>A download that you start by hand, such as a voice, asks first when the network is not allowed. One tap lets the download use mobile data one time. Bookglow also asks Play on mobile data this time? when you tap Play on an episode that is not on the phone, and your setting does not allow mobile data. Tap Play to use mobile data for that one episode.</p>
+    <p>A download goes on when you leave the app. On Android 14 and newer, a download that you tap shows a Downloading notice if notifications are allowed.</p>
     <h2 id="space">The phone is full</h2>
     <dl><dt>Why</dt><dd>Podcast episodes and voices use the most space.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -126,9 +127,10 @@
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open Settings, Widgets and tiles. Tap the widget again.</li><li>If nothing happens, touch and hold an empty spot on the home screen. Tap Widgets. Then pick Bookglow.</li><li>For the Read aloud tile, swipe down twice. Tap the pencil. Drag Read aloud into the panel.</li></ol>
     <h2 id="lostdata">My books or position are gone on a new phone</h2>
-    <dl><dt>Why</dt><dd>Your library and positions stay on the phone where they were made. Bookglow sends nothing to us.</dd></dl>
+    <dl><dt>Why</dt><dd>Your library and positions stay on the phone where they were made. Bookglow sends nothing to us. The Google backup brings back your settings and your reading streak only. It does not bring back books, picked files, feeds and podcasts.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Add your book files again. Use Add files.</li><li>Follow your feeds again. If you saved an OPML file on the old phone, use Import OPML. This re-imports the podcasts.</li></ol>
+    <p>If you set up the new phone with a phone to phone transfer, your feeds and followed shows come with it.</p>
     <h2 id="crash">The app closed by itself</h2>
     <dl><dt>Why</dt><dd>Something unexpected happened. Bookglow sends no crash reports. We only know what you tell us.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
