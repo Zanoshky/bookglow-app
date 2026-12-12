@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+<title>Morning Signal</title>
+<link>https://zanoshky.github.io/bookglow-app/demo/</link>
+<description>A short morning show about small habits that change a whole day. A demo show for Bookglow, with synthetic voices.</description>
+<language>en</language>
+<itunes:author>Bookglow demo</itunes:author>
+<itunes:image href="https://zanoshky.github.io/bookglow-app/demo/cover.png"/>
+<image><url>https://zanoshky.github.io/bookglow-app/demo/cover.png</url><title>Morning Signal</title><link>https://zanoshky.github.io/bookglow-app/demo/</link></image>
+<item>
+<title>Why a winter walk changes your day</title>
+<guid isPermaLink="false">morning-signal-1</guid>
+<pubDate>Fri, 11 Dec 2026 07:00:00 GMT</pubDate>
+<description>Twenty minutes of winter light, why it matters, and how to start.</description>
+<enclosure url="https://zanoshky.github.io/bookglow-app/demo/ep1.mp3" length="595968" type="audio/mpeg"/>
+<itunes:duration>74</itunes:duration>
+<itunes:episode>12</itunes:episode>
+<podcast:transcript url="https://zanoshky.github.io/bookglow-app/demo/ep1.vtt" type="text/vtt"/>
+<podcast:chapters url="https://zanoshky.github.io/bookglow-app/demo/ep1-chapters.json" type="application/json+chapters"/>
+</item>
+</channel>
+</rss>
