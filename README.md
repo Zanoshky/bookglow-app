@@ -26,7 +26,7 @@ This repo is the public home for Bookglow users. It has the user guide, bug repo
 
 Free: you can read and play everything. Every file format opens. These features are free: audiobooks, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting.
 
-Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play manages it. Insider adds natural voices, feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
+Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play manages it. Insider adds natural voices, LibriVox audiobooks, your servers and catalogs, bookmarks with notes, Sound (skip silence, volume boost and the equalizer), feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
 
 ## The guide
 

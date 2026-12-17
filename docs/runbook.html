@@ -27,7 +27,7 @@
 
     <p class="kicker">Runbook</p>
     <h1>Runbook</h1>
-    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 1.27.</p>
+    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 2.01.</p>
     <h2 id="insidergone">I paid for Insider. The paid features are still locked.</h2>
     <dl><dt>Why</dt><dd>Bookglow asks Google Play when it starts. A slow or pending payment can take a few minutes to appear. The Insider page shows <em>Your payment is pending</em> until Play confirms the payment.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -62,6 +62,11 @@
     <dl><dt>Why</dt><dd>A natural voice speaks through a small <em>voice player</em>. The voice player downloads by itself the first time. The row says <em>It needs the voice player</em> until the voice player is on the phone.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open Settings, Listening.</li><li>Tap Get voice player on the voice row.</li><li>Wait for Setting up the voice player to finish. If it fails with a code, check that you are online. Check that Google Play works. Then try again.</li></ol>
+    <h2 id="voicecrash">The app closed when a natural voice started</h2>
+    <dl><dt>Why</dt><dd>Version 1.27 and older had a fault. A natural voice (Heart or one of the ten voices) made no sound, and the app could close as soon as the voice started to read. Version 2.01 fixes this.</dd></dl>
+    <p><strong>Do these taps to fix it:</strong></p>
+    <ol><li>Open Google Play. Update Bookglow to version 2.01.</li><li>Until then, open Settings, Listening. Pick Your phone's voice.</li></ol>
+    <p>In 2.01, if a natural voice cannot start, your phone's voice reads instead and a note says so. The play bar shows the name of the voice that reads.</p>
     <h2 id="voicefree">My three free listens are used</h2>
     <dl><dt>Why</dt><dd>Natural voices are part of Insider. A free listener gets three listens. Then the phone's own voice reads on.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -94,11 +99,11 @@
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Tap the book. Tap Remove from Bookglow.</li><li>Get a copy without DRM.</li><li>Open Library, Books. Tap Add books, then Add files. Pick the new file.</li></ol>
     <h2 id="serverfail">I cannot sign in to my server or catalog</h2>
-    <dl><dt>Why</dt><dd>The messages are: <em>That user name or password did not work</em>, <em>Bookglow could not reach your server</em>, <em>Plain http works only for an address on your home network</em> and <em>Your sign in ended</em>. For a catalog: <em>That address is not an OPDS book catalog</em>.</dd></dl>
+    <dl><dt>Why</dt><dd>The messages are: <em>That user name or password did not work</em>, <em>Bookglow could not reach your server</em>, <em>Plain http works only for an address on your home network</em> and <em>Your sign in ended</em>. For a catalog: <em>That address is not an OPDS book catalog</em>. Servers and catalogs are part of Insider. Without Insider, the row shows an Insider mark.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Check the address. Try something like 192.168.1.5:13378. Use https for an address outside your home network.</li><li>Check that the server is on and that the phone can reach it.</li><li>Enter your user name and password again. For Plex, tap Sign in with Plex and enter the new code at plex.tv/link.</li><li>For a catalog, enter the address of the catalog. A site address often works.</li></ol>
     <h2 id="synclost">My place does not follow the server</h2>
-    <dl><dt>Why</dt><dd>Sync works for downloaded books from Audiobookshelf, Plex and Jellyfin. Bookglow sends the place when you pause and asks the server when the app starts and when you open the page. A book that plays keeps its own place. A paused book follows a newer place from the server. Plex keeps no place in the first 60 seconds of a track.</dd></dl>
+    <dl><dt>Why</dt><dd>Sync works for downloaded books from Audiobookshelf, Plex and Jellyfin. Bookglow sends the place when you pause and asks the server when the app starts and when you open the page. A book that plays keeps its own place. A paused book follows a newer place from the server. Plex keeps no place in the first 60 seconds of a track. Servers are part of Insider.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Pause the book. Wait a short time. Then open the server page again.</li><li>Check that you are signed in under Settings, Connected libraries.</li></ol>
     <h2 id="feednot">Feeds are not updating</h2>
