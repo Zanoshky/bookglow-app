@@ -4,20 +4,21 @@
 
 <h1 align="center">Bookglow</h1>
 
-<p align="center">Books, audiobooks, feeds and podcasts in one library for Android. Read them in your own size and spacing. Or let a voice read them to you. There is no account, no ads and no tracking.</p>
+<p align="center">Books, audiobooks, feeds and podcasts in one library for Android, iPhone and iPad. Read them in your own size and spacing. Or let a voice read them to you. There is no account, no ads and no tracking.</p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.zanoshky.bookglow"><b>Google Play</b></a> ·
+  <a href="https://apps.apple.com/app/id6847988377"><b>App Store</b></a> ·
   <a href="https://zanoshky.github.io/bookglow-app/privacy.html"><b>Privacy</b></a> ·
   <a href="https://zanoshky.github.io/bookglow-app/"><b>User guide</b></a> ·
   <a href="https://github.com/Zanoshky/bookglow-app/issues/new/choose"><b>Report a bug</b></a>
 </p>
 
-This repo is the public home for Bookglow users. It has the user guide, bug reports and feature requests. The app is a free Android app with an optional Insider subscription. The source of the app is not here.
+This repo is the public home for Bookglow users. It has the user guide, bug reports and feature requests. The app is a free app for Android, iPhone and iPad with an optional Insider subscription. The source of the app is not here.
 
 ## Quick start
 
-1. Install Bookglow from Google Play. It runs on Android 10 or newer.
+1. Install Bookglow from Google Play (Android 10 or newer) or from the App Store (iPhone and iPad).
 2. On the first run, pick what you read. Each choice fills its own page in your Library.
 3. Open Library, then Books. Tap Add files. Pick EPUB, PDF, text, FB2, CBZ or audiobook files.
 4. Open a book. Tap Start reading, or tap Listen to hear it read aloud.
@@ -26,7 +27,7 @@ This repo is the public home for Bookglow users. It has the user guide, bug repo
 
 Free: you can read and play everything. Every file format opens. These features are free: audiobooks, unlimited feeds by address, your phone's own voice, widgets, page colours and every text setting.
 
-Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play manages it. Insider adds natural voices, LibriVox audiobooks, your servers and catalogs, bookmarks with notes, Sound (skip silence, volume boost and the equalizer), feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
+Insider costs 1.99 a month (0.99 in countries with lower prices). Google Play or the App Store manages it. Insider adds natural voices, LibriVox audiobooks, your servers and catalogs, bookmarks with notes, Sound (skip silence, volume boost and the equalizer), feed search, Space and clean up, podcast ad skip, intro and credits skip, podcast subtitles, and Paper and light.
 
 ## The guide
 
