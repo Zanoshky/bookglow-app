@@ -27,7 +27,7 @@
 
     <p class="kicker">Runbook</p>
     <h1>Runbook</h1>
-    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 1.15.</p>
+    <p class="lede">If something is wrong, find the symptom. Read why it happens. Then follow the taps. This page is for version 1.27.</p>
     <h2 id="insidergone">I paid for Insider. The paid features are still locked.</h2>
     <dl><dt>Why</dt><dd>Bookglow asks Google Play when it starts. A slow or pending payment can take a few minutes to appear. The Insider page shows <em>Your payment is pending</em> until Play confirms the payment.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>
@@ -89,6 +89,18 @@
     <p><strong>Do these taps to fix it:</strong></p>
     <ol><li>Open the audiobook.</li><li>Tap Pick the file again. Choose the same file.</li></ol>
     <p>Bookglow keeps your place.</p>
+    <h2 id="mobidrm">A MOBI or AZW3 book will not open</h2>
+    <dl><dt>Why</dt><dd>A file bought in a store can have DRM. Bookglow never removes DRM and shows a plain message. Bookglow reads the text of a MOBI file. It skips the pictures inside it.</dd></dl>
+    <p><strong>Do these taps to fix it:</strong></p>
+    <ol><li>Tap the book. Tap Remove from Bookglow.</li><li>Get a copy without DRM.</li><li>Open Library, Books. Tap Add books, then Add files. Pick the new file.</li></ol>
+    <h2 id="serverfail">I cannot sign in to my server or catalog</h2>
+    <dl><dt>Why</dt><dd>The messages are: <em>That user name or password did not work</em>, <em>Bookglow could not reach your server</em>, <em>Plain http works only for an address on your home network</em> and <em>Your sign in ended</em>. For a catalog: <em>That address is not an OPDS book catalog</em>.</dd></dl>
+    <p><strong>Do these taps to fix it:</strong></p>
+    <ol><li>Check the address. Try something like 192.168.1.5:13378. Use https for an address outside your home network.</li><li>Check that the server is on and that the phone can reach it.</li><li>Enter your user name and password again. For Plex, tap Sign in with Plex and enter the new code at plex.tv/link.</li><li>For a catalog, enter the address of the catalog. A site address often works.</li></ol>
+    <h2 id="synclost">My place does not follow the server</h2>
+    <dl><dt>Why</dt><dd>Sync works for downloaded books from Audiobookshelf, Plex and Jellyfin. Bookglow sends the place when you pause and asks the server when the app starts and when you open the page. A book that plays keeps its own place. A paused book follows a newer place from the server. Plex keeps no place in the first 60 seconds of a track.</dd></dl>
+    <p><strong>Do these taps to fix it:</strong></p>
+    <ol><li>Pause the book. Wait a short time. Then open the server page again.</li><li>Check that you are signed in under Settings, Connected libraries.</li></ol>
     <h2 id="feednot">Feeds are not updating</h2>
     <dl><dt>Why</dt><dd>Feeds update when you open the app, if a feed was not asked in the last 30 minutes. Feeds also update when you pull down. In the background, feeds update approximately every 3 hours. The background job follows your Downloads choice. When the battery is low, Android can run it later. A feed that fails waits longer each time. The wait grows from 30 minutes up to 12 hours.</dd></dl>
     <p><strong>Do these taps to fix it:</strong></p>

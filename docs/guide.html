@@ -27,8 +27,8 @@
 
     <p class="kicker">Guide</p>
     <h1>How Bookglow works</h1>
-    <p class="lede">This page shows each screen in the order you meet them. The names here are the labels in the app. This guide is for version 1.26.</p>
-    <nav class="toc" aria-label="On this page"><a href="#bar">The bottom bar</a><a href="#first">First run</a><a href="#today">Today</a><a href="#library">Library</a><a href="#book">A book</a><a href="#reader">The reader</a><a href="#audio">An audiobook</a><a href="#feeds">Feeds and articles</a><a href="#pods">Podcasts</a><a href="#listen">Listen</a><a href="#settings">Settings</a><a href="#reading">Reading</a><a href="#listening">Listening</a><a href="#podset">Podcasts settings</a><a href="#goals">Reading goals</a><a href="#notes">Notifications and lock screen</a><a href="#dl">Downloads</a><a href="#space">Space and clean up</a><a href="#widgets">Widgets and tiles</a><a href="#insider">Insider</a><a href="#privacy">Privacy</a><a href="#about">About</a></nav>
+    <p class="lede">This page shows each screen in the order you meet them. The names here are the labels in the app. This guide is for version 1.27.</p>
+    <nav class="toc" aria-label="On this page"><a href="#bar">The bottom bar</a><a href="#first">First run</a><a href="#today">Today</a><a href="#library">Library</a><a href="#book">A book</a><a href="#reader">The reader</a><a href="#audio">An audiobook</a><a href="#sources">Servers, catalogs and free audiobooks</a><a href="#feeds">Feeds and articles</a><a href="#pods">Podcasts</a><a href="#listen">Listen</a><a href="#settings">Settings</a><a href="#reading">Reading</a><a href="#listening">Listening</a><a href="#podset">Podcasts settings</a><a href="#goals">Reading goals</a><a href="#notes">Notifications and lock screen</a><a href="#dl">Downloads</a><a href="#space">Space and clean up</a><a href="#widgets">Widgets and tiles</a><a href="#insider">Insider</a><a href="#privacy">Privacy</a><a href="#about">About</a></nav>
 
     <h2 id="bar">The bottom bar</h2>
     <p>The bar has four sections: <strong>Today</strong>, <strong>Library</strong>, <strong>Listen</strong> and <strong>Settings</strong>. A book opens full screen. So do an article, a podcast show, the player, Insider and the Settings pages. Back takes you out of them. A small player shows above the bar while audio plays.</p>
@@ -55,11 +55,11 @@
     <h2 id="library">Library</h2>
     <p>The Library has one full width control with three tabs: <strong>Books</strong>, <strong>Feeds</strong> and <strong>Podcasts</strong>.</p>
     <ul>
-      <li><strong>Books:</strong> Your books and audiobooks show as covers on a shelf. A cover shows a New mark. It shows how much you have read, in %. It shows Finished when you finish the book. <strong>Add files</strong> opens the Android file picker.</li>
+      <li><strong>Books:</strong> Your books and audiobooks show as covers on a shelf. A cover shows a New mark. It shows how much you have read, in %. It shows Finished when you finish the book. <strong>Add books</strong> opens a sheet with seven rows: Add files, Add a folder, From Audiobookshelf, Free audiobooks, From Plex, From Jellyfin and From a book catalog. When you have saved bookmarks, a <strong>Bookmarks</strong> row also shows here.</li>
       <li><strong>Feeds:</strong> Sites and blogs that you follow appear here. <strong>Add a feed</strong> opens a sheet. Enter the address of a site or feed there.</li>
       <li><strong>Podcasts:</strong> Shows that you follow appear here. <strong>Find a show</strong> searches for a show. It also accepts a feed link.</li>
     </ul>
-    <p>Bookglow opens only the files that you pick. You pick one file at a time in the Android picker. Bookglow never asks for access to all your files. Formats: EPUB, PDF, TXT, FB2, CBZ, and the audio formats MP3, M4B, M4A, OGG and Opus.</p>
+    <p>Bookglow opens only the files and the folders that you pick. You pick them in the Android picker. Bookglow never asks for access to all your files. Formats: EPUB, PDF, TXT, FB2, CBZ, MOBI, AZW3 (also AZW and PRC), and the audio formats MP3, M4B, M4A, OGG and Opus. A MOBI or AZW3 file with DRM shows a plain message and does not open. Bookglow skips pictures inside MOBI text.</p>
 
     <h2 id="book">A book</h2>
     <p>Tap a cover. The page shows the cover. It shows your position, such as <strong>Chapter 3 of 12</strong>, and how much you read, in %. It has two keys: <strong>Continue reading</strong> (or <strong>Start reading</strong>) and <strong>Listen</strong>.</p>
@@ -84,6 +84,22 @@
 
     <h2 id="audio">An audiobook</h2>
     <p>A book made of audio files shows <strong>Start listening</strong> or <strong>Continue listening</strong>. It also shows the time left, how much you heard, in %, and its chapters. Bookglow remembers where you stopped. If Android does not let Bookglow open the file, the page says so. Tap <strong>Pick the file again</strong> to connect it again.</p>
+    <p>The player has these keys: <strong>Bookmark</strong>, <strong>Earlier places</strong>, <strong>Sound</strong> and the speed key. Each audiobook keeps its own speed.</p>
+    <p><strong>Bookmark</strong> saves the moment and lets you add a note. <strong>Bookmarks</strong> in the Library lists all of them in one place. You can search the notes and the titles. In a book, <strong>All bookmarks</strong> shows the bookmarks of that book. Bookmarks are not in the Google backup.</p>
+    <p><strong>Earlier places</strong> lists where you were before each jump. A jump is a move of 20 seconds or more, a chapter skip, or a start from a bookmark. Tap a place to go back. The skip keys never add a place.</p>
+    <p><strong>Sound</strong> opens <strong>Skip silence</strong>, <strong>Volume boost</strong> (Off, Low, High) and <strong>Equalizer</strong> (Off, Clear voice, Warm, Bright, Less hiss). The same choices are in Settings, Listening.</p>
+
+    <h2 id="sources">Servers, catalogs and free audiobooks</h2>
+    <p>All of these are free. Open Library, Books and tap <strong>Add books</strong>. Or open Settings, <strong>Connected libraries</strong>. Bookglow downloads the book to your phone. Your Downloads choice sets the network.</p>
+    <ul>
+      <li><strong>Free audiobooks:</strong> Public domain recordings from LibriVox, read by volunteers. Tap <strong>Most listened</strong>, search by title or author, or pick a <strong>Language</strong>. Open a book to see the readers, then tap <strong>Download</strong>.</li>
+      <li><strong>From Audiobookshelf</strong> and <strong>From Jellyfin:</strong> Enter the server address, your user name and your password. Tap <strong>Sign in</strong>. Plain http works only for an address on your home network. Use https for other addresses.</li>
+      <li><strong>From Plex:</strong> Tap <strong>Sign in with Plex</strong>. Bookglow never sees your Plex password. Plex shows a short code. Enter it at plex.tv/link. Then pick your server. Bookglow lists the music and audiobook libraries. An album is one book.</li>
+      <li><strong>From a book catalog:</strong> Tap <strong>Add a catalog</strong>. Enter the address of an OPDS catalog, such as Calibre, Kavita or Komga. Enter a user name and a password only if the catalog asks for them. Search the catalog, then download a book. Formats that Bookglow cannot open show greyed.</li>
+    </ul>
+    <p>With Audiobookshelf, Plex and Jellyfin, your listening place syncs both ways. Bookglow sends it when you pause and from time to time while you play. It asks the server when the app starts and when you open the page. A paused book follows a newer place from the server. Plex keeps no place in the first 60 seconds of a track. Audiobookshelf also syncs your bookmarks.</p>
+    <p><strong>Add a folder</strong> in the Add books sheet gives Bookglow access to that one folder. Every book in it shows on the shelf. A folder with audio files is one book. Folders named CD 1, Disc 2 or Part 3 make one book in that order. Bookglow looks for new books each time it opens. Settings, <strong>Folders</strong> has <strong>Look again now</strong>.</p>
+    <p><strong>Android Auto:</strong> In the car, Bookglow shows <strong>Continue</strong>, <strong>Audiobooks</strong> and <strong>Podcasts</strong>. Pick one to play it, or ask by voice.</p>
 
     <h2 id="feeds">Feeds and articles</h2>
     <p>On Library, open Feeds and tap <strong>Add a feed</strong>. Enter a site, a feed, a channel or a profile address. Bookglow finds the feeds for it. Bookglow looks up the address on your phone, straight from the site. You can always follow a feed and paste an address for free.</p>
@@ -133,6 +149,7 @@
     <p>Go to Settings, then Listening. <strong>Voice:</strong> <strong>Your phone's voice</strong> is free. It speaks any language that your phone speaks. <strong>Heart</strong> is a warm voice in American English. The ten voices cover 11 languages. Both are Insider features. They run on your phone. They use no cloud.</p>
     <p>You decide to download each voice. Tap <strong>Download</strong>. Read the size and the network line. Then confirm. The first time, Bookglow also adds a small <strong>voice player</strong>.</p>
     <p>A free listener hears a natural voice for three listens. A sample plays before you download. <strong>Speed</strong> sets how fast it reads. Tap <strong>Speed</strong> to open a drawer from the bottom. Tap a speed. The drawer then closes.</p>
+    <p><strong>Audiobooks and podcasts:</strong> Under this heading are <strong>Skip silence</strong>, <strong>Volume boost</strong>, <strong>Equalizer</strong>, <strong>Rewind on resume</strong>, <strong>Skip back</strong> (5 to 60 seconds) and <strong>Skip forward</strong> (10 to 60 seconds). After a pause, Rewind on resume goes back a few seconds, and more after a long pause. These are free.</p>
     <p>1x is approximately 180 words a minute. <strong>Report a problem with the voice</strong> opens an email. The email has the voice name. It never has your text.</p>
     <p>The voices are synthetic. A synthetic voice is not a real person.</p>
 
